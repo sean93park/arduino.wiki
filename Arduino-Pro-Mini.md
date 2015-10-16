@@ -75,3 +75,5 @@ avrdude: Version 6.0.1, compiled on Apr 14 2015 at 18:03:40
 ##### Auto RESET with capacitor
 
 Connect 0.1uf capacitor between `RESET` and `DTR` pin. This will triggle `RESET` just before flashing.
+
+Sometimes works, but not always. I've to find out why...
