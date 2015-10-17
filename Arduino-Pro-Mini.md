@@ -15,7 +15,7 @@ If you search the internet some say pressing and releasing `RESET` at particular
 
 ##### Reason: baud rate should be 57600
 
-You need to set the baud rate to 57600.
+You need to set the baud rate to 57600. My guess is that 3.3V 8MHz clock is half of 5V 16MHz so that have to change the default baud rate 115200 in half.
 
 In the arduino folder, edit `avrdude.conf` file
 
