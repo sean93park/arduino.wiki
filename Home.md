@@ -1,5 +1,4 @@
 Welcome to the arduino wiki!
 
-What this is for...
-
-* Write down problems and how to solve when playing with Arduino
+* [Arduino Pro Mini](Arduino-Pro-Mini)
+* 
