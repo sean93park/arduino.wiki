@@ -6,7 +6,8 @@ https://arduino-info.wikispaces.com/LCD-Blue-I2C
 
 My board is named with `I2C LCD DISPLAY VERSION 1`. But as if it was some clone or something, it was working with address 0x3f.
 ```
-LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);  // Set the LCD I2C address
+// Set the LCD I2C address
+LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);
 ```
 
 #### Working with Arduino Pro mini
